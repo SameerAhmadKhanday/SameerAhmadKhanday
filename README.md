@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Sameer Ahmad Khanday
 **A passionate Web Developer **
 
-Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **sameerkhanday45@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🌱 **I’m currently learning:** Sales Force
 - 💬 **Ask me about:** Collaboration, Tech Support
